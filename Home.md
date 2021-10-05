@@ -92,3 +92,15 @@ const routes = new Router({
 // Load Events
 jQuery(document).ready(() => routes.loadEvents());
 ```
+
+
+### Настройка стилей для конкретных страниц на примере страницы Contacts\
+
+1) У страницы Contacts - `slug` также `contacts`. файл создаем с таким же названием
+
+2) в папке `\bato-starter-kit\web\app\themes\sage\resources\assets\styles\layouts` создаем файл `_contacts.scss`
+
+3) в файле `\bato-starter-kit\web\app\themes\sage\resources\assets\styles\main.scss` добавляем строку `@import "layouts/contacts";`
+
+4) все ок. файл подключается, за исключением ошибки `error Command failed with exit code 3221225477`. Это к Мукуте, как мастеру сборок.
+
