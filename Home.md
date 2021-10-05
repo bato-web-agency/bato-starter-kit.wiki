@@ -61,7 +61,7 @@ export default {
 
 добавляем строки `import templateContacts from './routes/templateContacts';`
 
-и добавлям иницализацию в Router, должно получится както вотакто
+и добавлям иницализацию в Router, должно получится вот так:
 
 ```plaintext
 // import external dependencies
